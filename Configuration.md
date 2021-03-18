@@ -2,9 +2,12 @@ Vein Mining is designed to be highly configurable, allowing users and modpack de
 
 ## Location
 ### Forge:
-**Server**: `veinmining-server.toml` in `serverconfigs` in the world save
+**Server***: `veinmining-server.toml` in `serverconfigs` in the world save
 
 **Client**: `veinmining-client.toml` in `config` in the root
+
+***Note**: Server configuration files can be placed in `defaultconfigs` in the root in order to provide default settings for all newly created worlds.
+
 ### Fabric:
 **Universal**: `veinmining.json5` in `config` in the root
 
