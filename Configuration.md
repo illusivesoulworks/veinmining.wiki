@@ -33,6 +33,19 @@ blocksPermission = "WHITELIST"
 
 **Fabric**:
 ```
-blocks = ["#c:ores"]
+"blocks": ["#c:ores"]
+"blocksPermission": "WHITELIST"
+```
+
+### Trees Only
+**Forge**:
+```
+blocks = ["#minecraft:logs"]
 blocksPermission = "WHITELIST"
+```
+
+**Fabric**:
+```
+"blocks": ["#minecraft:logs"]
+"blocksPermission": "WHITELIST"
 ```
