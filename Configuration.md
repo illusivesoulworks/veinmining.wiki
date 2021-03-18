@@ -19,7 +19,7 @@ This determines whether the `blocks` list is a whitelist or a blacklist. A white
 
 This is a list of blocks that are whitelisted/blacklisted according to the above `blocksPermission` setting. The format is `modid:name`. Tags in the format of `#modid:tag` are also acceptable.
 
-## Popular Presets
+## Popular Settings
 
 ### Ores Only
 **Forge**:
