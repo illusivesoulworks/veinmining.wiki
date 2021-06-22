@@ -49,3 +49,19 @@ blocksPermission = "WHITELIST"
 "blocks": ["#minecraft:logs"]
 "blocksPermission": "WHITELIST"
 ```
+
+## Configuring Items
+
+Items that can be enchanted are configurable. Entries are normally based on the registry name of the item, such as `minecraft:diamond_pickaxe`.
+
+However, there are special entries that you can use to denote classifications of items. Currently, these special entries are:
+- `is:tool` - All items that are considered tools
+- `is:pickaxe` - All items that are considered pickaxes
+- `is:shovel` - All items that are considered shovels
+- `is:axe` - All items that are considered axes
+- `is:hoe` - All items that are considered hoes
+
+An example of a configuration that allows all tools and the Quark Pickarang to be enchanted with Vein Mining:
+```
+items = ["is:tool", "quark:pickarang"]
+```
