@@ -15,9 +15,9 @@ Vein Mining is designed to be highly configurable, allowing users and modpack de
 The configuration option for the activation method (how the player activates vein mining when all other conditions are met) is located in the `config` folder's configuration file, `veinmining-client.toml` for Forge or `veinmining.json5` for Fabric.
 
 Possible Values:
-`"STANDING"` - Vein mining is active as long as the player is standing straight
-`"CROUCHING"` - Vein mining is active as long as the player is crouching
-`"KEYBINDING"` - Vein mining is active as long as the associated keybinding (found in the Controls menu) is held down
+* `"STANDING"` - Vein mining is active as long as the player is standing straight
+* `"CROUCHING"` - Vein mining is active as long as the player is crouching
+* `"KEYBINDING"` - Vein mining is active as long as the associated keybinding (found in the Controls menu) is held down
 
 ## Configuring Blocks
 The two most important configuration options for configuring blocks are the `blocks` list and the `blocksPermission` setting.
