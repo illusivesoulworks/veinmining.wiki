@@ -20,6 +20,8 @@ Possible Values:
 * `"KEYBINDING"` - Vein mining is active as long as the associated keybinding (found in the Controls menu) is held down
 
 ## Configuring Blocks
+The configuration option for blocks is located in the world save's `serverconfig` folder's configuration file, `veinmining-server.toml` for Forge or the `config` folder's configuration file, `veinmining.json5` for Fabric.
+
 The two most important configuration options for configuring blocks are the `blocks` list and the `blocksPermission` setting.
 
 `blocksPermission`
